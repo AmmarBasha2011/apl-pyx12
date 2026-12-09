@@ -1,20 +1,20 @@
 {
-  "name": "pyx12",
-  "package": "pyx12",
-  "version": "1.0.0",
-  "title": "مكتبة pyx12 — مكتبة pyx12 للغة APL للغة APL",
-  "description": "مكتبة pyx12 للغة APL. كلمات عربية للغة APL تلف حزمة pyx12.",
-  "entry": "pyx12_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pyx12"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pyx12"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pyx12"
+ "name": "pyx12",
+ "package": "pyx12",
+ "version": "1.0.0",
+ "title": "مكتبة pyx12 للغة APL",
+ "description": "مكتبة pyx12 للغة APL. كلمات عربية للغة APL تلف حزمة pyx12.",
+ "entry": "pyx12_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pyx12"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pyx12"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pyx12"
 }
